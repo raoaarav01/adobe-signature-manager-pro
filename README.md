@@ -62,3 +62,4 @@ Set your reminder cadence on day one and leave it alone. The default three-day i
 Adobe Signature Manager Pro is a product name referenced here for descriptive purposes. Adobe is a trademark of Adobe Inc. This page is an independent write-up and is not affiliated with or endorsed by Adobe.
 
 <!-- m:b64b062634 -->
+
